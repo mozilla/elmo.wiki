@@ -12,6 +12,7 @@ git commit
 git show HEAD > patch.diff
 # ...rinse and repeat...
 ```
+
 Once you get r+, you will want to:
 
 
@@ -32,7 +33,7 @@ Example:
 How you proceed depends on whether your feature branch has only one changeset, or more.
 
 A single changeset on the feature branch
-========================================
+----------------------------------------
 
 ```bash
 # ...change its message in line with the convention above...
@@ -43,7 +44,7 @@ git flow feature finish -r 600000-install-docs
 ```
 
 Multiple changesets on the feature branch
-========================================
+-----------------------------------------
 
 ```bash
 # rebase and squash all changesets into a single one...
