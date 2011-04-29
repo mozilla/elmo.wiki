@@ -15,7 +15,6 @@ git show HEAD > patch.diff
 
 Once you get r+, you will want to:
 
-
 - change the commit message,
 - rebase (and squash changesets),
 - merge onto develop.
@@ -28,7 +27,8 @@ The final commit message should include:
 - (optional) longer description separated by a blank line.
 
 Example:
-    Bug 600000 - Add installation instructions, r=stas
+
+> Bug 600000 - Add installation instructions, r=stas
 
 How you proceed depends on whether your feature branch has only one changeset, or more.
 
@@ -40,7 +40,7 @@ A single changeset on the feature branch
 git commit --amend
 
 # ...you're now ready to rebase onto develop...
-git flow feature finish -r 600000-install-docs
+git flow feature finish 600000-install-docs
 ```
 
 Multiple changesets on the feature branch
