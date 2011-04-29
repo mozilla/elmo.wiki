@@ -9,10 +9,20 @@ git show HEAD > patch.diff
 # ...address reviewer's comments...
 git commit 
 git show HEAD > patch.diff
-# ...once you get r+, you're ready to merge onto develop...
+# ...once you get r+, squash all commits into a single one
 git flow feature rebase -i 600000-new-feature
 # ...leave the first commit as 'pick'...
 # ...and 'squash' all other commits...
-# ...you're done!
+#     pick dd9511f Add the INSTALL file                                               
+#     squash bb0fc6e Add the pip/virtualenv step                                      
+#     squash 64a4f42 Add the third installation step, as per Bob's suggestion         
+#     squash 84d7d82 Specify Python version, as per Joe's review                      
+#     squash b377ca6 Add the env creation step 
+# ...edit the commit message for the rebased changeset to include:
+#     - the bug number
+#     - short summary of the changes made on the feature branch
+#     - reviews (e.g. r=stas)
+#     - (optional) longer description separated by a blank line.
+# ...you're now ready to merge onto develop
 git flow feature finish 600000-new-feature
 ```
