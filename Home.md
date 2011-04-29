@@ -32,3 +32,9 @@ git flow feature rebase -i 600000-install-docs
 # ...you're now ready to merge onto develop
 git flow feature finish 600000-install-docs
 ```
+
+
+Thanks to this workflow,
+
+- while you are working on the patch, you see the whole history of your changes on the feature branch,
+- but you merge a single commit onto develop branch, so you don't pollute the log with the automatic merge changesets.
