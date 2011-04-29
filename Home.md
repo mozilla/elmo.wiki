@@ -46,7 +46,7 @@ git flow feature rebase 600000-install-docs
 git flow feature finish 600000-install-docs
 
 # ...(you can combine two previous commands)...
-git flow feature finish -r 600000-install-docs
+# git flow feature finish -r 600000-install-docs
 ```
 
 Multiple changesets on the feature branch
