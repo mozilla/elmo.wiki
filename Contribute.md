@@ -67,6 +67,8 @@ Your editor will open again.  Adjust the commit message.  The final commit messa
 Example:
 
 > Bug 600000 - Add installation instructions, r=stas
+>
+> The installation instructions are in the INSTALL file.
 
 You are now ready to merge onto `develop`.
 
