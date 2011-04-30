@@ -42,6 +42,8 @@ Once you get r+, you will want to:
 - adjust the commit message,
 - merge onto `develop`.
 
+### Rebase
+
 ```bash
 # rebase and squash all changesets into a single one...
 git flow feature rebase -i 600000-install-docs
@@ -57,6 +59,8 @@ squash 84d7d82 Specify Python version, as per Joe's review
 squash b377ca6 Add the env creation step
 ```
 
+### Adjust the commit message
+
 Your editor will open again.  Adjust the commit message.  The final commit message should include:
 
 - the bug number
@@ -69,6 +73,8 @@ Example:
 > Bug 600000 - Add installation instructions, r=stas
 >
 > The installation instructions are in the INSTALL file.
+
+### Merge
 
 You are now ready to merge onto `develop`.
 
