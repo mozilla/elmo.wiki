@@ -68,7 +68,7 @@ Example:
 
 > Bug 600000 - Add installation instructions, r=stas
 
-You are now ready to merge onto `develop`
+You are now ready to merge onto `develop`.
 
 ```bash
 # ...merge and delete the feature branch...
