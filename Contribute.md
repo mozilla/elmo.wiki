@@ -1,5 +1,16 @@
 We use  [git flow](https://github.com/nvie/gitflow) to manage our branching process.  You're encouraged to make use of feature branches for every bug you work on.
 
+Getting Started
+---------------
+
+To get started, fork the elmo repository, and with your own fork,
+```bash
+git clone git://git@github.com/username/elmo.git
+cd elmo
+git checkout -b develop origin/develop
+git flow init -d
+```
+
 Summary
 -------
 
