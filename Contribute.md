@@ -7,7 +7,7 @@ To get started, fork the elmo repository, and with your own fork,
 ```bash
 git clone git://git@github.com/username/elmo.git
 cd elmo
-git submodule update --init --recursive vendor
+git submodule update --init --recursive 
 git checkout -b develop origin/develop
 git flow init -d
 ```
