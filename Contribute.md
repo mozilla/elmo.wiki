@@ -1,4 +1,4 @@
-We use  [git flow](https://github.com/nvie/gitflow) to manage our branching process.  You're encouraged to make use of feature branches for every bug you work on.
+We use  [git flow](https://github.com/nvie/gitflow) to manage our branching process.  You're encouraged to make use of feature branches for every bug you work on. There's even a list of [first good bugs](https://bugzilla.mozilla.org/buglist.cgi?resolution=---&status_whiteboard_type=allwordssubstr&query_format=advanced&status_whiteboard=good&component=Elmo&product=Webtools).
 
 Getting Started
 ---------------
