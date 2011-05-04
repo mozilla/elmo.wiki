@@ -1,4 +1,4 @@
-We use  [git flow](https://github.com/nvie/gitflow) to manage our branching process.  You're encouraged to make use of feature branches for every bug you work on. There's even a list of [good first bugs](https://bugzilla.mozilla.org/buglist.cgi?resolution=---&status_whiteboard_type=allwordssubstr&query_format=advanced&status_whiteboard=good&component=Elmo&product=Webtools).
+We use  [git flow](https://github.com/nvie/gitflow) to manage our branching process.  You're encouraged to make use of feature branches for every bug you work on.
 
 Getting Started
 ---------------
@@ -7,10 +7,13 @@ To get started, fork the elmo repository, and with your own fork,
 ```bash
 git clone git://git@github.com/username/elmo.git
 cd elmo
-git submodule update --init --recursive 
 git checkout -b develop origin/develop
+git submodule update --init --recursive 
 git flow init -d
 ```
+
+We've created a list of [good first bugs](https://bugzilla.mozilla.org/buglist.cgi?resolution=---&status_whiteboard_type=allwordssubstr&query_format=advanced&status_whiteboard=good&component=Elmo&product=Webtools) which should help you get familiar with the codebase.
+
 
 Summary
 -------
