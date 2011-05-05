@@ -9,7 +9,7 @@ git clone git://git@github.com/username/elmo.git
 cd elmo
 git checkout -b develop origin/develop
 git submodule update --init --recursive 
-git flow init -d
+git flow init -d  # answer yes to all defaults 
 ```
 
 We've created a list of [good first bugs](https://bugzilla.mozilla.org/buglist.cgi?resolution=---&status_whiteboard_type=allwordssubstr&query_format=advanced&status_whiteboard=good&component=Elmo&product=Webtools) which should help you get familiar with the codebase.
