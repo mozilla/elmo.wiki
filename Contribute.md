@@ -39,12 +39,12 @@ Start a new feature branch
 git flow feature start 600000-install-docs
 # ...write code...
 git commit -m "Add the INSTALL file"
-git show HEAD > patch.diff
+git diff develop > patch.diff
 # ...attach the patch on bugzilla and get review...
 
 # ...address reviewer's comments...
 git commit -m "Specify Python version, as per Joe's review"
-git show HEAD > patch.diff
+git diff develop > patch.diff
 # ...rinse and repeat...
 ```
 
