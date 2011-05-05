@@ -11,11 +11,13 @@ Remember, Django always makes sure tests are run with ``DEBUG=False`` so that's 
 
 ```python
 from settings import *
-
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': ':memory:',
     },
 }
+TEST_RUNNER = 'django.test.simple.DjangoTestSuiteRunner'
 ```
+
+The reason we change the ``TEST_RUNNER`` to plain old Django is because elmo uses a subclassed test runner called ``test_utils.runner.RadicalTestSuiteRunner`` which is specifically for MySQL so it can't be used when using ``sqlite3``.
