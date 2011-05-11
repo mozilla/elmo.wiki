@@ -48,6 +48,8 @@ git diff develop > patch.diff
 # ...rinse and repeat...
 ```
 
+> **Note:** If your changes include file renaming, generate the diff by running `git diff -M develop` (which stands for `git diff --find-renames develop`).  You can specify a similarity threshold if the default doesn't give you satisfying results, e.g. `git diff -M70% develop`.  Find out more about this option in [git documentation](http://www.kernel.org/pub/software/scm/git/docs/git-diff.html).
+
 Merge your feature branch after an r+
 -------------------------------------
 
