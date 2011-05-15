@@ -1,4 +1,5 @@
 - [[https://wiki.mozilla.org/L10n:Dashboard/Elmo]]
 - How to [[Contribute]]
+- [[Running locally]]
 - [[Keeping-up]]
 - [[RunningTests]]
