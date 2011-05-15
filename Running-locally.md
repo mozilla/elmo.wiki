@@ -1,0 +1,35 @@
+Clone the repository:
+
+```bash
+git clone --recursive git@github.com:mozilla/elmo.git
+cd elmo
+git checkout -b develop origin/develop
+git submodule update --init --recursive
+```
+
+Create and set up the [virtual environment](http://www.virtualenv.org/en/latest/index.html):
+
+```bash
+virtualenv --no-site-packages ../env
+source ../env/bin/activate
+pip install -r requirements/compiled.txt -r requirements/dev.txt
+```
+
+Configure the settings:
+
+```bash
+cp settings/local.py-dist settings/local.py
+vim settings/local.py
+```
+
+Sync the database:
+
+```bash
+./manage.py syncdb
+```
+
+Run the dev server:
+
+```bash
+./manage.py runserver
+```
