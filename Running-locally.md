@@ -12,7 +12,7 @@ Create and set up the [virtual environment](http://www.virtualenv.org/en/latest/
 ```bash
 virtualenv --no-site-packages ../env
 source ../env/bin/activate
-pip install -r requirements/compiled.txt -r requirements/dev.txt
+pip install -r requirements/compiled.txt -r requirements/prod.txt
 ```
 
 Configure the settings:
