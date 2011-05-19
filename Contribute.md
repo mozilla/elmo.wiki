@@ -14,6 +14,8 @@ git flow init -d  # answer yes to all defaults
 
 We've created a list of [good first bugs](https://bugzilla.mozilla.org/buglist.cgi?resolution=---&status_whiteboard_type=allwordssubstr&query_format=advanced&status_whiteboard=good&component=Elmo&product=Webtools) which should help you get familiar with the codebase.
 
+If you're new to git, check out the [git cheatsheat](http://cheat.errtheblog.com/s/git/).
+
 
 Summary
 -------
