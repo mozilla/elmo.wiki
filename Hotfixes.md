@@ -64,6 +64,8 @@ to
 Adjust the commit message
 -------------------------
 
+    $ git commit --amend
+
 The final commit message should include:
 
 - the bug number
