@@ -117,10 +117,10 @@ The name of the tag depends on whether you're doing a bustage fix, or are trying
 
 ### Bustage fix
 Use the last release's tag and append `.x` to it, where `x` is the smallest integer available.  Example:
-   
-   $ git tag -a 2011-05-23.1 master
+
+    $ git tag -a 2011-05-23.1 master
 
 ### Feature landing
 Tag this as a regular release, i.e. with a date.  Example:
-   
-   $ git tag -a 2011-05-24 master
+
+    $ git tag -a 2011-05-24 master
