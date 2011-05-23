@@ -53,7 +53,7 @@ git diff develop...HEAD > patch.diff
 
 `git diff develop...HEAD` is a shorthand diff command that let's you see what a merge to develop would introduce given the current HEAD.  Read more about it at http://learn.github.com/p/diff.html#what_a_merge_would_introduce.
 
-> **Note:** If your changes include file renaming, generate the diff by running `git diff -M develop` (which stands for `git diff --find-renames develop`).  You can specify a similarity threshold if the default doesn't give you satisfying results, e.g. `git diff -M70% develop`.  Find out more about this option in [git documentation](http://www.kernel.org/pub/software/scm/git/docs/git-diff.html).
+> **Note:** If your changes include file renaming, generate the diff by running `git diff -M develop...HEAD` (which stands for `git diff --find-renames develop...HEAD`).  You can specify a similarity threshold if the default doesn't give you satisfying results, e.g. `git diff -M70% develop...HEAD`.  Find out more about this option in [git documentation](http://www.kernel.org/pub/software/scm/git/docs/git-diff.html).
 
 Merge your feature branch after an r+
 -------------------------------------
