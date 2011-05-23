@@ -36,6 +36,7 @@ Thanks to this workflow,
 
 Start a new feature branch
 --------------------------
+Assume you're working on bug 600000 that is about adding installation docs to the codebase.
 
 ```bash
 git flow feature start 600000-install-docs
