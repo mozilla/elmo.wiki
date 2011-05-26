@@ -28,6 +28,8 @@ Sync the database:
 ./scripts/update_site.py -e dev
 ```
 
+> **Note:** the `update_site.py` script will run the database migrations, which also include the initial DB schema.  There's no need to run `syncdb` separately.
+
 Run the dev server:
 
 ```bash
