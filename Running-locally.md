@@ -25,7 +25,7 @@ vim settings/local.py
 Sync the database:
 
 ```bash
-./manage.py syncdb
+./scripts/update_site.py -e dev`
 ```
 
 Run the dev server:
