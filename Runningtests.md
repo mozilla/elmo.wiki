@@ -28,12 +28,12 @@ Coverage testing
 To check [code coverage](http://en.wikipedia.org/wiki/Code_coverage) you first of all need to have [Ned Batchalder's wonderful coverage module](http://nedbatchelder.com/code/coverage/) installed. Then, to test coverage on two apps it might look like this:
 
 ```
-$ /manage.py test --with-coverage --cover-package="homepage,shipping" --cover-html --cover-html-dir=coverage homepage shipping
+$ /manage.py test --with-coverage --cover-package="homepage,shipping" --cover-html homepage shipping
 ```
 
 That will give you a summary of the coverage which you can open in Firefox like this:
 
 ```
-$ open coverage/index.html
+$ open cover/index.html
 ```
 
