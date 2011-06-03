@@ -17,7 +17,23 @@ DATABASES = {
         'NAME': ':memory:',
     },
 }
-TEST_RUNNER = 'django.test.simple.DjangoTestSuiteRunner'
+TEST_RUNNER = 'django_nose.NoseTestSuiteRunner'
 ```
 
-The reason we change the ``TEST_RUNNER`` to plain old Django is because elmo uses a subclassed test runner called ``test_utils.runner.RadicalTestSuiteRunner`` which is specifically for MySQL so it can't be used when using ``sqlite3``.
+The reason we change the ``TEST_RUNNER`` to the standard ``django_nose`` test runner is because the base test runner, called ``test_utils.runner.RadicalTestSuiteRunner``, is specifically for MySQL so it can't be used when using ``sqlite3``.
+
+Coverage testing
+----------------
+
+To check coverage you first of all need to have Ned Batchalder's wonderful coverage module installed. Then, to test coverage on two apps it might look like this:
+
+```
+$ /manage.py test --with-coverage --cover-package="homepage,shipping" --cover-html --cover-erase --cover-html-dir=coverage homepage shipping
+```
+
+That will give you a summary of the coverage which you can open in Firefox like this:
+
+```
+$ open coverage/index.html
+```
+
