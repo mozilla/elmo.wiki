@@ -106,7 +106,7 @@ Summary of actions:
 
 ```
 
-Not the **finish -n** in the flow command.  This will prevent git flow from automatically tagging the merge commit on the `master` branch.  We do this because the tag naming scheme used by git flow is to use the name of the hotfix branch, which isn't really what we want.  We will tag ourselves in the next step.
+Note the **finish -n** in the flow command.  This will prevent git flow from automatically tagging the merge commit on the `master` branch.  We do this because the tag naming scheme used by git flow is to use the name of the hotfix branch, which isn't really what we want.  We will tag ourselves in the next step.
 
 Tag the release on master
 -------------------------
