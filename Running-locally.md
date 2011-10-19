@@ -10,8 +10,8 @@ git submodule update --init --recursive
 Create and set up the [virtual environment](http://www.virtualenv.org/en/latest/index.html):
 
 ```bash
-virtualenv --no-site-packages ../env
-source ../env/bin/activate
+virtualenv --no-site-packages env
+source env/bin/activate
 pip install -r requirements/compiled.txt -r requirements/prod.txt
 ```
 
