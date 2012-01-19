@@ -9,8 +9,10 @@ elmo uses compare-locales in the diff view in the pushes app. Run those tests. Y
 ## locale-inspector
 locale-inspector uses compare-locales in slave.py, the tests for this are on tests/test_compare.py. Run these, and update these if feasible by the update to compare-locales.
 
+locale-inspector tests require a good of weird stuff, including that runAll triggers a [Django bug](https://code.djangoproject.com/ticket/16317). You'll need to run that with a patched dumpdata.py. It'll write out allruns.json and mounts_local.py, which you can use to visually inspect the compare-locales results from within elmo.
+
 ## slave-ball
-slave-ball pulls in compare-locales through locale-inspector's slave.py code. You want to run locale-inspector's tests. You might even want to update those tests, if feasible. You want to update the submodules for both compare-locales and locale-inspector in vendor-local
+slave-ball pulls in compare-locales through locale-inspector's slave.py code. You want to run locale-inspector's tests. You want to update the submodules for both compare-locales and locale-inspector in vendor-local
 
 # Mercurial
 elmo, master-ball and slave-ball have more or less dependencies on mercurial and its internal python apis. locale-inspector only depends on the command-line interface of mercurial (at this time).
