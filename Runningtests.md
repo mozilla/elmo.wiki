@@ -38,6 +38,12 @@ When doing test-driven development it helps to be able to run individual tests o
 ./manage.py test tinder.tests:ViewsTestCase.test_showlog
 ```
 
+The magic colon is before the TestCase class, so in the case of shipping, you'd call
+
+```
+# Run a testcase in shipping
+./manage.py test shipping.tests.test_api:ApiActionTest.test_count
+
 Running tests over and over
 ---------------------------
 
