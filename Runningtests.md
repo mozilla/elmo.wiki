@@ -49,9 +49,7 @@ The optimal way to develop is to run tests, as fast as possible, as soon as poss
 
 (``kicker`` is a Ruby gem you install with ``gem install kicker``)
 
-```
-kicker -e 'FORCE_DB=1 ./manage.py test --settings=settings.local_test tinder.tests:ViewsTestCase.test_showlog' apps/tinder/
-``` 
+``kicker -e 'FORCE_DB=1 ./manage.py test --settings=settings.local_test tinder.tests:ViewsTestCase.test_showlog' apps/tinder/`` 
 
 That tells kicker to execute the tests whenever any file inside ``apps/tinder/`` is saved. The ``FORCE_DB=1`` is necessary because when using sqlite's ``::memory::`` database the tables need to be created every time. 
 
