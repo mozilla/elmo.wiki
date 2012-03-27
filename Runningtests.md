@@ -38,6 +38,23 @@ When doing test-driven development it helps to be able to run individual tests o
 ./manage.py test tinder.tests:ViewsTestCase.test_showlog
 ```
 
+Running tests over and over
+---------------------------
+
+The optimal way to develop is to run tests, as fast as possible, as soon as possible. To do that,
+
+1. Make sure you have a local test settings file that uses sqlite
+2. Use the nosetests syntax to run an individual test method
+3. Use ``kicker`` (or something equivalent) to monitor file changes and immediately execute the test run
+
+(``kicker`` is a Ruby gem you install with ``gem install kicker``)
+
+```
+kicker -e 'FORCE_DB=1 ./manage.py test --settings=settings.local_test tinder.tests:ViewsTestCase.test_showlog' apps/tinder/
+``` 
+
+That tells kicker to execute the tests whenever any file inside ``apps/tinder/`` is saved. The ``FORCE_DB=1`` is necessary because when using sqlite's ``::memory::`` database the tables need to be created every time. 
+
 Coverage testing
 ----------------
 
