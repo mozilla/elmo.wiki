@@ -22,6 +22,22 @@ TEST_RUNNER = 'django_nose.NoseTestSuiteRunner'
 
 The reason we change the ``TEST_RUNNER`` to the standard ``django_nose`` test runner is because the base test runner, called ``test_utils.runner.RadicalTestSuiteRunner``, is specifically for MySQL so it can't be used when using ``sqlite3``.
 
+Running individual test cases or individual tests
+-------------------------------------------------
+
+When doing test-driven development it helps to be able to run individual tests over and over. Here's how with nosetests (which finds the tests for Django to run)
+
+```
+# Run a specific file
+./manage.py test tinder.tests
+
+# Run a specific test case class
+./manage.py test tinder.tests:ViewsTestCase
+
+# Run a specific test method in a test case
+./manage.py test tinder.tests:ViewsTestCase.test_showlog
+```
+
 Coverage testing
 ----------------
 
