@@ -22,21 +22,14 @@ cp settings/local.py-dist settings/local.py
 vim settings/local.py
 ```
 
-Sync the database:
-
-Sadly, because of a (bug in nashvegas)[https://github.com/paltman/nashvegas/issues/26] you can't use nashvegas to create the database from scratch. Instead you have to use `syncdb` and seed forward to the last migration script. So, if this is the first time you need to find out what the highest number is inside `./migrations/`. E.g. 0010. 
+Sync the database, then run South's migration process:
 
 ```bash
 ./manage.py syncdb --noinput
-./manage.py upgradedb --seed 0010 -p migrations
+./manage.py migrate
 ```
 
-If you already have a database you can use the regular `upgradedb` command which is:
-
-```bash
-./manage.py upgradedb --execute -p migrations
-```
-...which is the same as running
+If you already have a database you can simply run the regular `migrate`, which is the same as running:
 
 ```bash
 ./scripts/update_site.py -e dev
