@@ -29,7 +29,17 @@ Sync the database, then run South's migration process:
 ./manage.py migrate
 ```
 
-If you already have a database you can simply run the regular `migrate`, which is the same as running:
+If you already have a database you need to update it so it knows about South's migration system, so you want to run `migrate` with the ``--fake`` option, like this (you only need to do that once):
+
+```bash
+./manage.py migrate --fake
+```
+When you simply want to update your database and you already have set South up, simply run `migrate`:
+
+```bash
+./manage.py migrate
+```
+...which is the same as running:
 
 ```bash
 ./scripts/update_site.py -e dev
