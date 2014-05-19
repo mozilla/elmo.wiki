@@ -45,6 +45,16 @@ The magic colon is before the TestCase class, so in the case of shipping, you'd 
 ./manage.py test shipping.tests.test_api:ApiActionTest.test_count
 ```
 
+Getting to pdb
+--------------
+
+Run the tests via
+
+```
+# disable output capturing for pdb
+./manage.py test -s
+```
+
 Running tests over and over
 ---------------------------
 
