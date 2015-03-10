@@ -12,7 +12,7 @@ Create and set up the [virtual environment](http://www.virtualenv.org/en/latest/
 ```bash
 virtualenv --no-site-packages env
 source env/bin/activate
-./vendor-local/lib/python/peep.py -r requirements/dev.txt -r requirements/compiled.txt --target=vendor
+./vendor-local/lib/python/peep.py install -r requirements/dev.txt -r requirements/compiled.txt --target=vendor
 ```
 
 Configure the settings:
