@@ -18,8 +18,8 @@ source env/bin/activate
 Configure the settings:
 
 ```bash
-cp settings/local.py-dist settings/local.py
-vim settings/local.py
+cp elmo/settings/local.py-dist elmo/settings/local.py
+vim elmo/settings/local.py
 ```
 
 Sync the database, then run South's migration process:
