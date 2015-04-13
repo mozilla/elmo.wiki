@@ -20,6 +20,8 @@ Configure the settings:
 ```bash
 cp elmo/settings/local.py-dist elmo/settings/local.py
 vim elmo/settings/local.py
+cp elmo/settings/mounts_local.py-dist elmo/settings/mounts_local.py
+vim elmo/settings/mounts_local.py
 ```
 
 Sync the database, then run South's migration process:
