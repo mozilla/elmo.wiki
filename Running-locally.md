@@ -20,6 +20,10 @@ Configure the settings:
 ```bash
 cp elmo/settings/local.py-dist elmo/settings/local.py
 vim elmo/settings/local.py
+```
+
+If you have mercurial repositories from a10n, you want to set up:
+```bash
 cp elmo/settings/mounts_local.py-dist elmo/settings/mounts_local.py
 vim elmo/settings/mounts_local.py
 ```
