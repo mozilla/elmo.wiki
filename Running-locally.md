@@ -1,7 +1,7 @@
 Clone the repository:
 
 ```bash
-git clone --recursive git@github.com:mozilla/elmo.git
+git clone --recursive https://github.com/mozilla/elmo.git
 cd elmo
 git checkout -b develop origin/develop
 git submodule update --init --recursive
