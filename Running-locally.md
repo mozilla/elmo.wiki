@@ -1,18 +1,15 @@
 Clone the repository:
 
 ```bash
-git clone --recursive https://github.com/mozilla/elmo.git
+git clone -b develop https://github.com/mozilla/elmo.git
 cd elmo
-git checkout -b develop origin/develop
-git submodule update --init --recursive
 ```
 
 Create and set up the [virtual environment](http://www.virtualenv.org/en/latest/index.html):
 
 ```bash
-virtualenv --no-site-packages env
+virtualenv env
 source env/bin/activate
-./vendor-local/lib/python/peep.py install -r requirements/dev.txt -r requirements/compiled.txt --target=vendor
 ```
 
 Configure the settings:
@@ -28,12 +25,13 @@ cp elmo/settings/mounts_local.py-dist elmo/settings/mounts_local.py
 vim elmo/settings/mounts_local.py
 ```
 
-Sync the database, then run South's migration process:
+Setting up python dependencies, database migrations etc are done by:
 
 ```bash
-./manage.py syncdb --noinput
-./manage.py migrate
+./scripts/update_site.py
 ```
+
+In the future, you can also use that command to update elmo and pull in new requirements to your local install.
 
 If you already have a database you need to update it so it knows about South's migration system, so you want to run `migrate` with the ``--fake`` option, like this (you only need to do that once):
 
@@ -45,13 +43,6 @@ When you simply want to update your database and you already have set South up, 
 ```bash
 ./manage.py migrate
 ```
-...which is the same as running:
-
-```bash
-./scripts/update_site.py -e dev
-```
-
-> **Note:** the `update_site.py` script will run the database migrations, which also include the initial DB schema.  There's no need to run `syncdb` separately.
 
 Run the dev server:
 
