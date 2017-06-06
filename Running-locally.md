@@ -3,6 +3,7 @@ Clone the repository:
 ```bash
 git clone -b develop https://github.com/mozilla/elmo.git
 cd elmo
+git submodule update --init
 ```
 
 Create and set up the [virtual environment](http://www.virtualenv.org/en/latest/index.html):
@@ -10,6 +11,7 @@ Create and set up the [virtual environment](http://www.virtualenv.org/en/latest/
 ```bash
 virtualenv env
 source env/bin/activate
+pip install -r requirements/dev.txt
 ```
 
 Configure the settings:
@@ -33,11 +35,6 @@ Setting up python dependencies, database migrations etc are done by:
 
 In the future, you can also use that command to update elmo and pull in new requirements to your local install.
 
-If you already have a database you need to update it so it knows about South's migration system, so you want to run `migrate` with the ``--fake`` option, like this (you only need to do that once):
-
-```bash
-./manage.py migrate --fake
-```
 When you simply want to update your database and you already have set South up, simply run `migrate`:
 
 ```bash
