@@ -73,10 +73,10 @@ That tells kicker to execute the tests whenever any file inside ``apps/tinder/``
 Coverage testing
 ----------------
 
-To check [code coverage](http://en.wikipedia.org/wiki/Code_coverage) you first of all need to have [Ned Batchalder's wonderful coverage module](http://nedbatchelder.com/code/coverage/) installed. Then, to test coverage on two apps it might look like this:
+To check [code coverage](https://en.wikipedia.org/wiki/Code_coverage) you first of all need to have [coverage](https://coverage.readthedocs.io/en/latest/) installed. Then, to test coverage on a single apps it might look like this:
 
 ```
-$ ./manage.py test --with-coverage --cover-package="homepage,shipping" --cover-html
+$ coverage run --source=apps/mbdb ./manage.py test && coverage html
 ```
 
 That will give you a summary of the coverage which you can open in Firefox like this:
